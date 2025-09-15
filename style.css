@@ -1,1 +1,40 @@
+body{
 
+    font-family: sans-serif;
+    
+    text-align: center;
+    
+    text-shadow: 2px 2px 4px #000000;
+    
+    color: #000000;
+    
+    font-size: 30px;
+    
+    margin-top: 80px;
+    
+    background-color: #ffd4e2;
+    
+    display: flex;
+    
+    flex-direction: column;
+    
+    grid-template-columns: repeat(2, auto);}
+    
+    button {
+    
+    margin: 10px;
+    
+    padding: 15px 30px;
+    
+    font-size: 18px;
+    
+    border: none;
+    
+    border-radius: 8px;
+    
+    background-color: #ff90be;
+    
+    color: rgba(0, 0, 0, 0.753);
+    
+    cursor: pointer;
+    }
